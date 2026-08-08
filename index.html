@@ -256,7 +256,16 @@ a{color:inherit}
     grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
     gap:72px;
     padding-block:52px 128px;
+    /* El recibo es mas alto que el texto. Con align-items:start quedaba un
+       hueco muerto enorme debajo del texto en pantallas anchas. Centrado, las
+       dos columnas se equilibran. */
+    align-items:center;
   }
+}
+/* En monitores grandes el contenido puede respirar mas sin perder el ancho
+   de lectura, que lo sigue limitando cada bloque de texto por su cuenta. */
+@media (min-width:1600px){
+  .envoltura{max-width:1380px}
 }
 
 .hero h1{
