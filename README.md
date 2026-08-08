@@ -29,6 +29,6 @@ Todo el CSS y el JS van en linea dentro de `index.html`.
 ## Publicar
 
 Todavia NO esta publicada. Destino previsto: GitHub Pages en
-`Robert30z/shopflow` -> https://robert30z.github.io/shopflow/
+`Robert30z/shopflow-web` -> https://robert30z.github.io/shopflow-web/
 Si se compra dominio propio hay que cambiar `canonical`, los dos `og:url`,
 `og:image`, el `sitemap.xml`, `robots.txt` y anadir un `CNAME`.
