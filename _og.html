@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    width:1200px;height:630px;
+    background:#E7E8E3;
+    color:#15181D;
+    font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+    display:flex;flex-direction:column;
+    position:relative;overflow:hidden;
+  }
+  .franja{
+    height:14px;
+    background:repeating-linear-gradient(-45deg,#DE9B22 0 22px,#15181D 22px 44px);
+  }
+  .cuerpo{
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:64px;
+    padding:0 78px;
+  }
+  .izq{flex:1;min-width:0}
+  .marca{
+    display:flex;align-items:center;gap:12px;
+    margin-bottom:34px;
+  }
+  .cuadro{
+    width:38px;height:38px;background:#15181D;color:#E7E8E3;
+    display:grid;place-items:center;
+    font-family:ui-monospace,Consolas,monospace;font-size:17px;
+  }
+  .nombre{
+    font-family:Haettenschweiler,Impact,"Arial Narrow Bold",sans-serif;
+    font-size:38px;text-transform:uppercase;letter-spacing:.01em;
+  }
+  h1{
+    font-family:Haettenschweiler,Impact,"Arial Narrow Bold",sans-serif;
+    font-size:92px;line-height:.9;text-transform:uppercase;
+    letter-spacing:.005em;
+  }
+  h1 .am{color:#7E5100}
+  p{
+    margin-top:26px;font-size:25px;line-height:1.42;
+    color:#4F5763;max-width:19ch;
+  }
+  .der{
+    width:392px;flex:0 0 auto;
+    background:#FCFCFB;
+    border:1px solid rgba(21,24,29,.14);
+    border-radius:5px;
+    padding:26px 24px;
+    box-shadow:0 20px 50px -24px rgba(21,24,29,.4);
+    font-size:16px;
+  }
+  .cab{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    padding-bottom:13px;border-bottom:1px dashed rgba(21,24,29,.3);
+  }
+  .num{
+    font-family:ui-monospace,Consolas,monospace;
+    font-size:13px;letter-spacing:.11em;color:#565F6B;text-transform:uppercase;
+  }
+  .carro{
+    font-family:Haettenschweiler,Impact,sans-serif;
+    font-size:24px;text-transform:uppercase;margin-top:4px;
+  }
+  .sello{
+    font-family:ui-monospace,Consolas,monospace;
+    font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    border:1px solid #2F6B3C;color:#2F6B3C;padding:5px 9px;border-radius:2px;
+  }
+  .fila{
+    display:flex;justify-content:space-between;gap:12px;
+    padding:11px 0;border-bottom:1px solid rgba(21,24,29,.12);
+  }
+  .fila span:last-child{font-family:ui-monospace,Consolas,monospace}
+  .fotos{display:flex;gap:5px;margin-top:7px}
+  .f{width:52px;height:38px;border-radius:2px;border:1px solid rgba(21,24,29,.14)}
+  .f1{background:linear-gradient(150deg,#3A4048,#23282F 55%,#171B21)}
+  .f2{background:linear-gradient(150deg,#4A4038,#2C261F 60%,#1A1713)}
+  .f3{background:linear-gradient(150deg,#33424A,#1F2A31 60%,#151C21)}
+  .tot{
+    display:flex;justify-content:space-between;align-items:baseline;
+    padding-top:14px;margin-top:6px;border-top:1px dashed rgba(21,24,29,.3);
+  }
+  .tot .r{font-family:ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.12em;color:#565F6B;text-transform:uppercase}
+  .tot .v{font-family:Haettenschweiler,Impact,sans-serif;font-size:34px}
+  .chico{font-size:13px;color:#565F6B;margin-top:3px}
+</style>
+</head>
+<body>
+  <div class="franja"></div>
+  <div class="cuerpo">
+    <div class="izq">
+      <div class="marca">
+        <div class="cuadro">SF</div>
+        <div class="nombre">ShopFlow</div>
+      </div>
+      <h1>El taller<br>ordenado<br><span class="am">desde el celular</span></h1>
+      <p>Ordenes con firma, fotos del carro y recibo por WhatsApp.</p>
+    </div>
+
+    <div class="der">
+      <div class="cab">
+        <div>
+          <div class="num">Orden 1042</div>
+          <div class="carro">Corolla S 2013</div>
+        </div>
+        <div class="sello">Firmada</div>
+      </div>
+      <div class="fila"><span>Aceite sintetico</span><span>140.00</span></div>
+      <div class="fila"><span>Rotacion de gomas</span><span>0.00</span></div>
+      <div class="fila" style="display:block">
+        <div style="display:flex;justify-content:space-between"><span>Inspeccion con fotos</span><span style="font-family:ui-monospace,Consolas,monospace">0.00</span></div>
+        <div class="fotos"><div class="f f1"></div><div class="f f2"></div><div class="f f3"></div></div>
+      </div>
+      <div class="tot">
+        <span class="r">Total</span>
+        <span class="v">$155.10</span>
+      </div>
+      <div class="chico">Incluye IVU 11.5 % sobre las piezas</div>
+    </div>
+  </div>
+</body>
+</html>

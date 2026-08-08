@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robert30z.github.io/shopflow/sitemap.xml
